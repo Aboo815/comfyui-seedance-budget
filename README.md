@@ -1,5 +1,7 @@
 # Seedance Budget for ComfyUI
 
+[中文](README.zh-CN.md)
+
 Two nodes for Seedance 2.0, 2.5 and 2.6 video. One tells you what a set of shots will cost, retakes included. The other generates clips and stops before it passes your budget.
 
 | Node | What it does | Paid |
@@ -41,6 +43,6 @@ Costs are estimates from the price table in `seedance.py`, checked on 22 Decembe
 - Version 0.1.0 was tested in ComfyUI against a mock API. It has not yet been checked with a paid generation.
 - This project is made by people who work with PxRouter.
 
-More free tools: [tools.pxrouter.com](https://tools.pxrouter.com/)
+More free tools: [pricing.pxrouter.com/tools](https://pricing.pxrouter.com/tools/)
 
 MIT licensed.
